@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.js": "/static/js/main.5404ec66.js",
+    "static/media/nextgencoders.png": "/static/media/nextgencoders.65509db759c3fc2fefbf.png",
+    "index.html": "/index.html",
+    "main.5404ec66.js.map": "/static/js/main.5404ec66.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.5404ec66.js"
+  ]
+}
