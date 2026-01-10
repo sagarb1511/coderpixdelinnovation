@@ -1,11 +1,11 @@
 {
   "files": {
-    "main.js": "/static/js/main.5404ec66.js",
-    "static/media/nextgencoders.png": "/static/media/nextgencoders.65509db759c3fc2fefbf.png",
-    "index.html": "/index.html",
-    "main.5404ec66.js.map": "/static/js/main.5404ec66.js.map"
+    "main.js": "/coderpixdelinnovation/static/js/main.d4bfd71b.js",
+    "static/media/nextgencoders.png": "/coderpixdelinnovation/static/media/nextgencoders.65509db759c3fc2fefbf.png",
+    "index.html": "/coderpixdelinnovation/index.html",
+    "main.d4bfd71b.js.map": "/coderpixdelinnovation/static/js/main.d4bfd71b.js.map"
   },
   "entrypoints": [
-    "static/js/main.5404ec66.js"
+    "static/js/main.d4bfd71b.js"
   ]
 }
